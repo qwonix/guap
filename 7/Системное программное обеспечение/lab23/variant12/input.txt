@@ -1,0 +1,4 @@
+/* Корректные операторы цикла, вариант 12. */
+while index_1 < XIV do index_1 := index_1 + I;
+while balance > V do balance := balance - II;
+while flag = X do flag := IX;
