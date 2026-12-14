@@ -1,0 +1,2 @@
+/* Пример цикла варианта 12 */
+while count + I < X do count := count - I;
